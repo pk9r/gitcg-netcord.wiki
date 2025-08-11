@@ -21,6 +21,7 @@ options:
 ## 2. Card code discord channel
 
 You can use the bot in a Discord channel to decode card codes. Simply send a message with the card code, and the bot will respond with the decoded card information.
+> <img width="868" height="642" alt="image" src="https://github.com/user-attachments/assets/b7015f16-ac20-4413-b25a-a0f7614da039" />
 
 ## 3. HoYoLAB
 
