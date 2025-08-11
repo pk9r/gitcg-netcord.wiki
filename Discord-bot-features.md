@@ -18,6 +18,10 @@ options:
   - Playable
 - lang: Language. Default: `en-us`.
 
-## HoYoLAB
+## 2. Card code discord channel
 
+You can use the bot in a Discord channel to decode card codes. Simply send a message with the card code, and the bot will respond with the decoded card information.
 
+## 3. HoYoLAB
+
+The bot can also interact with HoYoLAB to fetch user data and game information. You can link your HoYoLAB account to the bot for a more personalized experience.
